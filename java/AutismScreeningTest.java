@@ -39,7 +39,7 @@ public class AutismScreeningTest {
         System.out.println("=====================================");
         System.out.println("   Autism Behavioral Screening Test");
         System.out.println("=====================================");
-        System.out.println("Answer each statement about the child.\n");
+        System.out.println("Answer each statement about your child.\n");
 
         for (int i = 0; i < QUESTIONS.length; i++) {
             System.out.println("Q" + (i + 1) + ": " + QUESTIONS[i]);
